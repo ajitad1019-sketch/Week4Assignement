@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Question 3 Parameter/Question 3 Parameter.csproj" />
+  <Project Path="Question 4  Constructors/Question 4  Constructors.csproj" />
+  <Project Path="Question 5 Enum and Records/Question 5 Enum and Records.csproj" />
+  <Project Path="Question 6 Debugging/Question 6 Debugging.csproj" />
+  <Project Path="Question1 Class And Object/Question1 Class And Object.csproj" />
+  <Project Path="UtilityHelper.cs/Question 2 Methods.csproj" />
+</Solution>
